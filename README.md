@@ -44,35 +44,35 @@ Master the fundamental concepts of software architecture including architectural
 
 ### Module 2: AWS Cloud Fundamentals
 
-#### [Chapter 3.1: AWS Core Services - Compute & Storage](Chapter_03_AWS_Fundamentals_Part1.md)
+#### [Chapter 3.1: AWS Core Services - Compute & Storage](Chapter_03_Part1_AWS_Core_Services_Compute_and_Storage.md)
 Deep dive into AWS compute (EC2, Lambda) and storage services (S3, EBS, EFS) with practical use cases and best practices.
 
 **Key Topics:** EC2 instances, AWS Lambda, S3, EBS, EFS, storage classes
 
 ---
 
-#### [Chapter 3.2: AWS Core Services - Networking & Connectivity](Chapter_03_AWS_Fundamentals_Part2.md)
+#### [Chapter 3.2: AWS Core Services - Networking & Connectivity](Chapter_03_Part2_AWS_Core_Services_Networking_and_Connectivity.md)
 Understand AWS networking fundamentals including VPC, subnets, security groups, and connectivity options.
 
 **Key Topics:** VPC, subnets, route tables, security groups, NACLs, VPN, Direct Connect
 
 ---
 
-#### [Chapter 3.3: Load Balancing & Traffic Distribution](Chapter_03_Part3_Load_Balancers.md)
+#### [Chapter 3.3: Load Balancing & Traffic Distribution](Chapter_03_Part3_Load_Balancing_and_Traffic_Distribution.md)
 Master AWS load balancing solutions (ALB, NLB, GLB) and traffic management strategies.
 
 **Key Topics:** Application Load Balancer, Network Load Balancer, Gateway Load Balancer, target groups
 
 ---
 
-#### [Chapter 3.4: Database Services & Data Management](Chapter_03_Part4_Database_Services.md)
+#### [Chapter 3.4: Database Services & Data Management](Chapter_03_Part4_Database_Services_and_Data_Management.md)
 Explore AWS database options including RDS, DynamoDB, Aurora, and data management best practices.
 
 **Key Topics:** RDS, DynamoDB, Aurora, Redshift, database selection, performance optimization
 
 ---
 
-#### [Chapter 3.5: Serverless Computing & Event-Driven Architecture](Chapter_03_Part5_Serverless_Computing.md)
+#### [Chapter 3.5: Serverless Computing & Event-Driven Architecture](Chapter_03_Part5_Serverless_Computing_and_Event_Driven_Architecture.md)
 Learn serverless computing concepts, Lambda functions, and event-driven architecture patterns.
 
 **Key Topics:** AWS Lambda, API Gateway, Step Functions, EventBridge, serverless patterns
@@ -95,7 +95,7 @@ Master load balancing algorithms, proxy patterns, and traffic distribution strat
 
 ---
 
-#### [Chapter 4.3: Decoupling Systems with Queues and Streams](Chapter_04_Part3_Decoupling_Systems.md)
+#### [Chapter 4.3: Decoupling Systems with Queues and Streams](Chapter_04_Part3_Decoupling_Systems_with_Queues_and_Streams.md)
 Learn how to decouple systems using message queues and event streaming for better reliability and scalability.
 
 **Key Topics:** SQS, SNS, message queues, pub/sub patterns, event-driven architecture
@@ -118,21 +118,21 @@ Deep dive into Apache Kafka architecture, topics, partitions, and consumer group
 
 ---
 
-#### [Chapter 5.2: Data Streaming and Real-Time Processing](Chapter_05_Part2_Data_Streaming.md)
+#### [Chapter 5.2: Data Streaming and Real-Time Processing](Chapter_05_Part2_Data_Streaming_and_Real_Time_Processing.md)
 Master data streaming concepts, real-time analytics, and stream processing patterns.
 
 **Key Topics:** Stream processing, Kinesis, real-time analytics, data pipelines
 
 ---
 
-#### [Chapter 5.3: AWS Messaging Services (SQS, SNS, EventBridge)](Chapter_05_Part3_AWS_Messaging_Services.md)
+#### [Chapter 5.3: AWS Messaging Services (SQS, SNS, EventBridge)](Chapter_05_Part3_AWS_Messaging_Services_SQS_SNS_EventBridge.md)
 Learn AWS messaging services for building decoupled, event-driven architectures.
 
 **Key Topics:** SQS, SNS, EventBridge, message filtering, dead letter queues
 
 ---
 
-#### [Chapter 5.4: WebSockets and Asynchronous Communication Patterns](Chapter_05_Part4_WebSockets_and_Other_Async_Patterns.md)
+#### [Chapter 5.4: WebSockets and Asynchronous Communication Patterns](Chapter_05_Part4_WebSockets_and_Asynchronous_Communication_Patterns.md)
 Explore real-time communication with WebSockets, long polling, and async patterns.
 
 **Key Topics:** WebSockets, API Gateway WebSocket APIs, real-time notifications, async patterns
@@ -148,7 +148,7 @@ Understand monolithic, layered, and traditional architectural patterns and their
 
 ---
 
-#### [Chapter 6.2: Microservices Architecture Principles](Chapter_06_Part2_Microservices_Architecture.md)
+#### [Chapter 6.2: Microservices Architecture Principles](Chapter_06_Part2_Microservices_Architecture_Principles.md)
 Master microservices architecture principles, benefits, and challenges for building distributed systems.
 
 **Key Topics:** Microservices principles, domain-driven design, service boundaries, decomposition
@@ -169,14 +169,14 @@ Explore advanced microservices patterns including saga, CQRS, event sourcing, an
 
 ---
 
-#### [Chapter 6.5: Migration Strategies from Monolith to Microservices](Chapter_06_Part5_Migration_Strategies.md)
+#### [Chapter 6.5: Migration Strategies from Monolith to Microservices](Chapter_06_Part5_Migration_Strategies_from_Monolith_to_Microservices.md)
 Learn practical strategies for migrating from monolithic to microservices architecture.
 
 **Key Topics:** Strangler fig pattern, migration strategies, refactoring approaches, anti-patterns
 
 ---
 
-#### [Chapter 6.6: Serverless Architecture Patterns](Chapter_06_Part6_Serverless_Architecture.md)
+#### [Chapter 6.6: Serverless Architecture Patterns](Chapter_06_Part6_Serverless_Architecture_Patterns.md)
 Master serverless architecture patterns and best practices for building cost-effective, scalable applications.
 
 **Key Topics:** Serverless patterns, Lambda best practices, cold starts, cost optimization
@@ -185,28 +185,28 @@ Master serverless architecture patterns and best practices for building cost-eff
 
 ### Module 6: Security & Compliance
 
-#### [Chapter 7.1: Authentication and Authorization](Chapter_07_Part1_Authentication_Authorization.md)
+#### [Chapter 7.1: Authentication and Authorization](Chapter_07_Part1_Authentication_and_Authorization.md)
 Implement secure authentication and authorization using AWS services and industry best practices.
 
 **Key Topics:** Cognito, IAM, OAuth 2.0, SAML, RBAC, ABAC
 
 ---
 
-#### [Chapter 7.2: JWT Tokens and API Security](Chapter_07_Part2_JWT_Token_Security.md)
+#### [Chapter 7.2: JWT Tokens and API Security](Chapter_07_Part2_JWT_Tokens_and_API_Security.md)
 Master JWT tokens, API security, and token-based authentication patterns.
 
 **Key Topics:** JWT structure, token validation, refresh tokens, API security best practices
 
 ---
 
-#### [Chapter 7.3: Encryption and Secrets Management](Chapter_07_Part3_Encryption_Secrets.md)
+#### [Chapter 7.3: Encryption and Secrets Management](Chapter_07_Part3_Encryption_and_Secrets_Management.md)
 Secure data with encryption at rest and in transit, and manage secrets effectively.
 
 **Key Topics:** KMS, Secrets Manager, encryption strategies, certificate management
 
 ---
 
-#### [Chapter 7.4: Network Security and Infrastructure Protection](Chapter_07_Part4_Network_Security.md)
+#### [Chapter 7.4: Network Security and Infrastructure Protection](Chapter_07_Part4_Network_Security_and_Infrastructure_Protection.md)
 Build secure networks with VPCs, security groups, WAF, and DDoS protection.
 
 **Key Topics:** Network isolation, WAF, Shield, security groups, NACLs, GuardDuty
@@ -215,28 +215,28 @@ Build secure networks with VPCs, security groups, WAF, and DDoS protection.
 
 ### Module 7: Performance & Scalability
 
-#### [Chapter 8.1: Auto Scaling Strategies](Chapter_08_Part1_Auto_Scaling.md)
+#### [Chapter 8.1: Auto Scaling Strategies](Chapter_08_Part1_Auto_Scaling_Strategies.md)
 Implement effective auto-scaling for compute, storage, and database resources.
 
 **Key Topics:** Auto Scaling Groups, scaling policies, predictive scaling, application auto scaling
 
 ---
 
-#### [Chapter 8.2: Caching Strategies for Performance](Chapter_08_Part2_Caching_Strategies.md)
+#### [Chapter 8.2: Caching Strategies for Performance](Chapter_08_Part2_Caching_Strategies_for_Performance.md)
 Optimize performance with caching at multiple layers using ElastiCache, CloudFront, and DAX.
 
 **Key Topics:** Redis, Memcached, caching patterns, cache invalidation, CDN caching
 
 ---
 
-#### [Chapter 8.3: CDN and Edge Computing](Chapter_08_Part3_CDN_Edge_Computing.md)
+#### [Chapter 8.3: CDN and Edge Computing](Chapter_08_Part3_CDN_and_Edge_Computing.md)
 Leverage CloudFront CDN and edge computing for global performance optimization.
 
 **Key Topics:** CloudFront, edge locations, Lambda@Edge, content delivery optimization
 
 ---
 
-#### [Chapter 8.4: Database Scaling and Optimization](Chapter_08_Part4_Database_Scaling.md)
+#### [Chapter 8.4: Database Scaling and Optimization](Chapter_08_Part4_Database_Scaling_and_Optimization.md)
 Scale databases effectively with read replicas, sharding, and performance optimization techniques.
 
 **Key Topics:** Read replicas, sharding, connection pooling, query optimization, Aurora scaling
@@ -245,21 +245,21 @@ Scale databases effectively with read replicas, sharding, and performance optimi
 
 ### Module 8: Reliability & Operations
 
-#### [Chapter 9.1: Disaster Recovery and Backup Strategies](Chapter_09_Part1_Disaster_Recovery_Backups.md)
+#### [Chapter 9.1: Disaster Recovery and Backup Strategies](Chapter_09_Part1_Disaster_Recovery_and_Backup_Strategies.md)
 Design and implement disaster recovery plans with appropriate RTO and RPO targets.
 
 **Key Topics:** Backup strategies, DR patterns, RTO/RPO, AWS Backup, cross-region replication
 
 ---
 
-#### [Chapter 9.2: Monitoring, Logging, and Observability](Chapter_09_Part2_Monitoring_Observability.md)
+#### [Chapter 9.2: Monitoring, Logging, and Observability](Chapter_09_Part2_Monitoring_Logging_and_Observability.md)
 Build observable systems with comprehensive monitoring, logging, and tracing.
 
 **Key Topics:** CloudWatch, X-Ray, distributed tracing, metrics, logs, alarms
 
 ---
 
-#### [Chapter 9.3: Chaos Engineering and Resilience Testing](Chapter_09_Part3_Chaos_Engineering.md)
+#### [Chapter 9.3: Chaos Engineering and Resilience Testing](Chapter_09_Part3_Chaos_Engineering_and_Resilience_Testing.md)
 Build confidence in system reliability through chaos engineering practices and resilience testing.
 
 **Key Topics:** Chaos engineering principles, fault injection, resilience testing, AWS FIS
@@ -268,28 +268,28 @@ Build confidence in system reliability through chaos engineering practices and r
 
 ### Module 9: High Availability & Multi-Region
 
-#### [Chapter 10.1: Multi-AZ High Availability Patterns](Chapter_10_Part1_Multi_AZ_High_Availability.md)
+#### [Chapter 10.1: Multi-AZ High Availability Patterns](Chapter_10_Part1_Multi_AZ_High_Availability_Patterns.md)
 Design highly available systems using multi-AZ deployments and failover strategies.
 
 **Key Topics:** Multi-AZ deployments, availability zones, failover, health checks
 
 ---
 
-#### [Chapter 10.2: Infrastructure Separation and Environment Management](Chapter_10_Part2_Infrastructure_Separation_Guide.md)
+#### [Chapter 10.2: Infrastructure Separation and Environment Management](Chapter_10_Part2_Infrastructure_Separation_and_Environment_Management.md)
 Implement proper environment separation and infrastructure management strategies.
 
 **Key Topics:** Environment separation, account strategy, landing zones, organizational units
 
 ---
 
-#### [Chapter 10.3: Multi-Region Architecture Patterns](Chapter_10_Part2_Multi_Region_Architecture.md)
+#### [Chapter 10.3: Multi-Region Architecture Patterns](Chapter_10_Part3_Multi_Region_Architecture_Patterns.md)
 Build globally distributed systems with multi-region architectures for disaster recovery and performance.
 
 **Key Topics:** Multi-region patterns, Route 53, global databases, cross-region replication
 
 ---
 
-#### [Chapter 10.4: Zero Downtime Deployments](Chapter_10_Part3_Zero_Downtime_Deployments.md)
+#### [Chapter 10.4: Zero Downtime Deployments](Chapter_10_Part4_Zero_Downtime_Deployments.md)
 Implement blue-green, canary, and rolling deployment strategies for zero downtime releases.
 
 **Key Topics:** Blue-green deployments, canary releases, rolling updates, deployment strategies
